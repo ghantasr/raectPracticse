@@ -1,0 +1,7 @@
+.modal-static {
+    animation: none !important;
+    transform: none !important;
+  }
+  .avatar {
+    border-radius: 50%;
+  }
